@@ -1,0 +1,57 @@
+carros_da_empresa = [
+    # CADILLAC
+    {"Make": "CADILLAC", "Model": "1967 Cadillac DeVille"},
+    {"Make": "CADILLAC", "Model": "2016 Cadillac ATS-V"},
+    {"Make": "CADILLAC", "Model": "2018 Cadillac CT6 Luxury"},
+    {"Make": "CADILLAC", "Model": "2022 Cadillac CT4-V Blackwing"},
+    {"Make": "CADILLAC", "Model": "2024 Cadillac CT5-V Blackwing"},
+    
+    # INFINITI
+    {"Make": "INFINITI", "Model": "2011 Infiniti G25X"},
+    {"Make": "INFINITI", "Model": "2012 INFINITI M37X"},
+    {"Make": "INFINITI", "Model": "2018 INFINITI Q60 3.0T SPORT"},
+    {"Make": "INFINITI", "Model": "2014 INFINITI Q50 HYBRID SPORT"},
+    {"Make": "INFINITI", "Model": "2009 INFINITI M45"},
+    
+    # BMW
+    {"Make": "BMW", "Model": "2003 BMW M3"},
+    {"Make": "BMW", "Model": "2025 BMW M3 Competition xDrive"},
+    {"Make": "BMW", "Model": "2008 BMW M5"},
+    {"Make": "BMW", "Model": "2007 BMW 750i"},
+    {"Make": "BMW", "Model": "2001 BMW 740iL"},
+    
+    # SUBARU
+    {"Make": "SUBARU", "Model": "2020 Subaru Legacy Sport"},
+    {"Make": "SUBARU", "Model": "2002 Subaru Outback H6-3.0 VDC"},
+    {"Make": "SUBARU", "Model": "2013 Subaru BRZ Premium"},
+    {"Make": "SUBARU", "Model": "2004 Subaru Impreza WRX"},
+    {"Make": "SUBARU", "Model": "2005 Subaru Impreza 2.5R"},
+    
+    # AUDI
+    {"Make": "AUDI", "Model": "2018 Audi R8 5.2 V10"},
+    {"Make": "AUDI", "Model": "2003 Audi RS6 4.2"},
+    {"Make": "AUDI", "Model": "2011 Audi R8 5.2"},
+    {"Make": "AUDI", "Model": "2009 Audi R8 4.2"},
+    {"Make": "AUDI", "Model": "1985 Audi 4000 S Quattro"},
+    
+    # MITSUBISHI
+    {"Make": "MITSUBISHI", "Model": "2011 Mitsubishi Galant ES/SE"},
+    {"Make": "MITSUBISHI", "Model": "2007 Mitsubishi Raider LS"},
+    {"Make": "MITSUBISHI", "Model": "1996 Mitsubishi Eclipse Spyder GS"},
+    {"Make": "MITSUBISHI", "Model": "2003 Mitsubishi Lancer OZ Rally"},
+    {"Make": "MITSUBISHI", "Model": "2003 Mitsubishi Eclipse GTS"},
+    
+    # Rolls Royce
+    {"Make": "Rolls Royce", "Model": "Rolls-Royce Phantom VIII"},
+    {"Make": "Rolls Royce", "Model": "Rolls-Royce Cullinan"},
+    {"Make": "Rolls Royce", "Model": "Rolls-Royce Wraith"},
+    {"Make": "Rolls Royce", "Model": "Rolls-Royce Ghost (2021+)"},
+    {"Make": "Rolls Royce", "Model": "Rolls-Royce Dawn"},
+    
+    # Lotus
+    {"Make": "Lotus", "Model": "Lotus Omega"},
+    {"Make": "Lotus", "Model": "Lotus Evija"},
+    {"Make": "Lotus", "Model": "Lotus Exige Cup 430"},
+    {"Make": "Lotus", "Model": "Lotus Emira"},
+    {"Make": "Lotus", "Model": "Lotus Esprit V8"},
+]
